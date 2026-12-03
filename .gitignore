@@ -1,0 +1,13 @@
+__pycache__/
+data_dl/
+pairs_train.tsv
+pairs_test.tsv
+runs/
+maps/
+ckpt/*
+!ckpt/step12000.pt
+train_log.json
+eval.json
+measure.json
+order_test.json
+testloss.json
